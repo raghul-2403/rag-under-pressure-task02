@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+NCERT_RAG_DATA/
+empty_data/
+*.pdf
